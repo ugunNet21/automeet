@@ -1,0 +1,6 @@
+# requirements.txt
+discord.py[voice]
+python-dotenv
+requests
+pytz
+gTTS
